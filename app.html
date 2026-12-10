@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Afrin's Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER AND NAVIGATION -->
+    <header>
+        <nav class="navbar">
+
+            <h2 class="logo">Afrin.</h2>
+
+            <button id="menu-btn" class="menu-btn"
+                aria-label="Open navigation menu"
+                aria-expanded="false">
+                ☰
+              
+            </button>
+
+            <ul id="nav-links" class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button id="theme-btn" class="theme-btn"
+                aria-label="Switch to dark mode">
+                🌙
+            </button>
+
+        </nav>
+    </header>
+
+
+    <!-- HOME SECTION -->
+    <section id="home" class="hero reveal">
+
+        <div class="home-content">
+            <h1>Hello, I'm Afrin Banu</h1>
+
+            <h3>Aspiring Web Developer</h3>
+
+            <p>
+                I am a MSc Computer Science student interested in web development.
+                I enjoy learning new technologies and creating
+                simple and useful websites.
+            </p>
+
+            <a href="#contact" class="btn">Contact Me</a>
+        </div>
+
+        <div class="profile">
+            <img src="C:\Users\rmd82\OneDrive\Pictures\2.jpg" alt="Afrin Banu">
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about reveal">
+
+        <h2>About Me</h2>
+
+        <p>
+    
+            I have basic knowledge of HTML, CSS, JavaScript,
+            Python, Java and SQL. I am interested in improving
+            my programming skills and building real-world projects.
+        </p>
+
+    </section>
+
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="skills-section reveal">
+
+        <h2>My Skills</h2>
+
+        <div class="skills-container">
+
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">Python</div>
+            <div class="skill">Java</div>
+            <div class="skill">SQL</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact reveal">
+
+        <h2>Contact Me</h2>
+
+        <p>Feel free to contact me for opportunities or queries.</p>
+
+        <form id="contact-form">
+
+            <label for="name">Your Name</label>
+            <input type="text" id="name"
+                placeholder="Enter your name" required>
+
+            <label for="email">Your Email</label>
+            <input type="email" id="email"
+                placeholder="Enter your email" required>
+
+            <label for="message">Your Message</label>
+            <textarea id="message"
+                placeholder="Write your message"
+                rows="5" required></textarea>
+
+            <button type="submit" class="btn">Send Message</button>
+
+            <p id="form-message" aria-live="polite"></p>
+
+        </form>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Afrin Banu. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
