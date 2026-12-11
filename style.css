@@ -204,6 +204,94 @@ header {
 .skill:hover {
     transform: translateY(-5px);
 }
+/* PROJECTS SECTION */
+
+.projects-section {
+    padding: 60px 10%;
+    text-align: center;
+}
+
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.project-card {
+    background-color: var(--card);
+    padding: 25px;
+    border-radius: 10px;
+    text-align: left;
+    transition: transform 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+.project-card h3 {
+    color: var(--primary);
+    margin-bottom: 12px;
+}
+
+.project-card p {
+    margin-bottom: 18px;
+}
+
+.project-card a {
+    display: inline-block;
+    margin: 5px 10px 0 0;
+    color: var(--primary);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.project-card a:hover {
+    text-decoration: underline;
+}
+
+
+/* EDUCATION SECTION */
+
+.education-section {
+    padding: 60px 10%;
+    text-align: center;
+    background-color: var(--about-background);
+}
+
+.education-card {
+    max-width: 600px;
+    margin: 25px auto 0;
+    padding: 25px;
+    background-color: var(--card);
+    border-radius: 10px;
+    text-align: left;
+}
+
+.education-card h3 {
+    color: var(--primary);
+    margin-bottom: 12px;
+}
+
+
+/* RESUME BUTTON */
+
+.resume-btn {
+    margin: 15px 5px;
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media screen and (max-width: 768px) {
+
+    .projects-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+
 
 
 /* CONTACT SECTION */
